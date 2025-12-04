@@ -3,8 +3,8 @@ it does exactly what it says on the tin.
 
 ## Build and run
 ```sh
-# Compile sf using GCC
-gcc main.c -o sf
+# Compile sf
+make
 
 # Usage
 ./sf <pattern> <file>
